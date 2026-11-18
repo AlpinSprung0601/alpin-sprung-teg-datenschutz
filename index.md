@@ -21,6 +21,7 @@ Für die Nutzung der App ist ein Benutzerkonto erforderlich. Die Nutzung ist ab 
 - E-Mail-Adresse und Passwort (das Passwort wird von Firebase Authentication gesichert gespeichert, wir haben keinen Zugriff darauf)
 - Benutzer-ID (eine zufällige technische Kennung)
 - Zeitpunkt der Registrierung und der letzten Anmeldung
+- Benutzername und Avatar (von Ihnen frei gewählt, für andere Nutzer sichtbar, siehe Punkt 4)
 
 Zweck ist die Bereitstellung des Kontos und der App-Funktionen. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
 
@@ -29,14 +30,15 @@ Zweck ist die Bereitstellung des Kontos und der App-Funktionen. Rechtsgrundlage 
 Wenn Sie Events erstellen, Bewertungen abgeben oder Favoriten speichern, verarbeiten wir diese Inhalte:
 
 - Events (Titel, Beschreibung, Veranstalter, Ort, Region, Zeiten, Preise, Ermäßigungen, Links, Bild): Nach der Freigabe sind sie für alle Nutzer sichtbar. Die Zuordnung zu Ihrem Konto erfolgt über die interne Benutzer-ID und ist für andere nicht sichtbar.
-- Bewertungen und Kommentare: Sie werden für andere Nutzer unter der Bezeichnung „Nutzer“ angezeigt, ohne Name und E-Mail-Adresse. Intern wird die Benutzer-ID gespeichert.
+- Benutzername und Avatar: Sie werden in Ihrem öffentlichen Profil gespeichert und sind für angemeldete Nutzer sichtbar, zum Beispiel bei Ihren Bewertungen. Bitte verwenden Sie nicht Ihren echten, vollständigen Namen. Sie können beides jederzeit unter Profil → „Profil bearbeiten“ ändern.
+- Bewertungen und Kommentare: Sie werden für andere Nutzer mit Ihrem Benutzernamen und Avatar angezeigt, nie mit Ihrer E-Mail-Adresse. Ohne Benutzernamen erscheint die Bezeichnung „Nutzer“. Intern wird die Benutzer-ID gespeichert.
 - Favoriten: Sie sind nur für Sie selbst sichtbar.
 
 Bitte veröffentlichen Sie keine personenbezogenen Daten Dritter ohne deren Zustimmung und laden Sie nur Bilder hoch, für die Sie die Rechte besitzen. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
 
 ## 5. Moderation und Meldungen
 
-Neue Events werden vor der Veröffentlichung von uns geprüft. Beim Absenden einer Bewertung prüft die App den Text automatisch auf Schimpfwörter, dabei werden keine Daten gespeichert.
+Neue Events werden vor der Veröffentlichung von uns geprüft. Beim Absenden einer Bewertung und beim Speichern eines Benutzernamens prüft die App den Text automatisch auf Schimpfwörter, dabei werden keine zusätzlichen Daten gespeichert. Unpassende Benutzernamen können wir ändern oder löschen.
 
 Nutzer können Bewertungen melden. Dabei speichern wir Ihre Benutzer-ID, den gewählten Grund, den Text der gemeldeten Bewertung und die Kennung des Events.
 
@@ -51,7 +53,7 @@ Rechtsgrundlage ist unser berechtigtes Interesse am Schutz vor rechtswidrigen In
 Die App nutzt Dienste von Google Firebase. Dabei werden Daten auf Servern von Google verarbeitet. Verwendet werden:
 
 - Firebase Authentication (Anmeldung)
-- Cloud Firestore (Datenbank für Events, Bewertungen, Favoriten und Meldungen)
+- Cloud Firestore (Datenbank für Events, Bewertungen, Favoriten, Profile und Meldungen)
 - Cloud Storage for Firebase (Event-Bilder)
 - Firebase App Check (Schutz vor Missbrauch)
 
@@ -83,7 +85,7 @@ Beim Zugriff auf die genannten Dienste verarbeitet Google technisch notwendige D
 
 ## 11. Speicherdauer
 
-- Konto und Favoriten: bis zur Löschung des Kontos
+- Konto, Profil (Benutzername und Avatar) und Favoriten: bis zur Löschung des Kontos
 - Bewertungen: bis zur Löschung des Events, nach Löschung des Kontos bleiben sie ohne Kontobezug erhalten
 - Abgelaufene Events: 30 Tage im Archiv, danach Löschung samt Bild und Bewertungen
 - Meldungen: solange dies zur Dokumentation der Moderation erforderlich ist
@@ -100,7 +102,7 @@ Sie haben außerdem das Recht, sich bei der Datenschutzbehörde zu beschweren (�
 
 ## 13. Löschung des Benutzerkontos
 
-Sie können Ihr Konto jederzeit in der App löschen: Profil → „Konto löschen“. Dabei werden Ihr Konto und Ihre Favoriten gelöscht. Von Ihnen erstellte Events werden sofort ausgeblendet und spätestens innerhalb von 30 Tagen endgültig gelöscht, einschließlich Bild und der Bewertungen dazu. Bewertungen, die Sie zu Events anderer abgegeben haben, bleiben ohne Bezug zu Ihrem Konto erhalten (sie wurden ohnehin nur als „Nutzer“ angezeigt). Meldungen zu Inhalten bleiben zur Dokumentation der Moderation gespeichert. Gesetzliche Aufbewahrungspflichten bleiben unberührt.
+Sie können Ihr Konto jederzeit in der App löschen: Profil → „Konto löschen“. Dabei werden Ihr Konto, Ihr Profil (Benutzername und Avatar) und Ihre Favoriten gelöscht. Von Ihnen erstellte Events werden sofort ausgeblendet und spätestens innerhalb von 30 Tagen endgültig gelöscht, einschließlich Bild und der Bewertungen dazu. Bewertungen, die Sie zu Events anderer abgegeben haben, bleiben ohne Bezug zu Ihrem Konto erhalten und werden danach nur noch als „Nutzer“ ohne Benutzernamen und Avatar angezeigt. Meldungen zu Inhalten bleiben zur Dokumentation der Moderation gespeichert. Gesetzliche Aufbewahrungspflichten bleiben unberührt.
 
 Alternativ können Sie die Löschung per E-Mail an alpinsprung@icloud.com beantragen.
 
