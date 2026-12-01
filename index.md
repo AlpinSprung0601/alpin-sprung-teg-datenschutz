@@ -22,6 +22,7 @@ Für die Nutzung der App ist ein Benutzerkonto erforderlich. Die Nutzung ist ab 
 - Benutzer-ID (eine zufällige technische Kennung)
 - Zeitpunkt der Registrierung und der letzten Anmeldung
 - Benutzername und Avatar (von Ihnen frei gewählt, für andere Nutzer sichtbar, siehe Punkt 4)
+- Bestätigung der E-Mail-Adresse (nur wenn Sie E-Coupons einlösen, siehe Punkt 4a)
 
 Zweck ist die Bereitstellung des Kontos und der App-Funktionen. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
 
@@ -35,6 +36,16 @@ Wenn Sie Events erstellen, Bewertungen abgeben oder Favoriten speichern, verarbe
 - Favoriten: Sie sind nur für Sie selbst sichtbar.
 
 Bitte veröffentlichen Sie keine personenbezogenen Daten Dritter ohne deren Zustimmung und laden Sie nur Bilder hoch, für die Sie die Rechte besitzen. Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO).
+
+## 4a. E-Coupons (Partner-Angebote)
+
+Unter „E-Coupons“ zeigt die App Angebote von Partnern, zum Beispiel von Lokalen, Veranstaltern oder Online-Shops. Partner erhalten von uns keine personenbezogenen Daten.
+
+- Online-Codes: Das Anzeigen und Kopieren eines Rabatt-Codes speichern wir nicht. Wenn Sie „Zum Shop“ antippen, öffnet sich die Website des Partners in Ihrem Browser. Dort gilt die Datenschutzerklärung des Partners.
+- Vor-Ort-Coupons: Beim Einlösen speichern wir Ihre Benutzer-ID, die Kennung des Coupons, einen zufälligen Bestätigungscode und den Zeitpunkt der Einlösung, aber weder Ihren Namen noch Ihre E-Mail-Adresse. So stellen wir sicher, dass jeder Coupon nur einmal pro Person eingelöst wird. Die Anzahl der Einlösungen können wir dem Partner ohne Personenbezug mitteilen. Die Bestätigung mit Code, Benutzername und Avatar wird nur auf Ihrem Bildschirm angezeigt.
+- Bestätigung der E-Mail-Adresse: Vor der ersten Einlösung bitten wir Sie einmalig, Ihre E-Mail-Adresse zu bestätigen. Dazu sendet Firebase Authentication eine E-Mail mit einem Bestätigungslink an Ihre Adresse und speichert, dass die Adresse bestätigt ist.
+
+Rechtsgrundlage ist die Vertragserfüllung (Art. 6 Abs. 1 lit. b DSGVO) sowie unser berechtigtes Interesse, Mehrfacheinlösungen und Missbrauch zu verhindern (Art. 6 Abs. 1 lit. f DSGVO).
 
 ## 5. Moderation und Meldungen
 
@@ -53,7 +64,7 @@ Rechtsgrundlage ist unser berechtigtes Interesse am Schutz vor rechtswidrigen In
 Die App nutzt Dienste von Google Firebase. Dabei werden Daten auf Servern von Google verarbeitet. Verwendet werden:
 
 - Firebase Authentication (Anmeldung)
-- Cloud Firestore (Datenbank für Events, Bewertungen, Favoriten, Profile und Meldungen)
+- Cloud Firestore (Datenbank für Events, Bewertungen, Favoriten, Profile, Meldungen sowie E-Coupons und deren Einlösungen)
 - Cloud Storage for Firebase (Event-Bilder)
 - Firebase App Check (Schutz vor Missbrauch)
 
@@ -89,6 +100,7 @@ Beim Zugriff auf die genannten Dienste verarbeitet Google technisch notwendige D
 - Bewertungen: bis zur Löschung des Events, nach Löschung des Kontos bleiben sie ohne Kontobezug erhalten
 - Abgelaufene Events: 30 Tage im Archiv, danach Löschung samt Bild und Bewertungen
 - Meldungen: solange dies zur Dokumentation der Moderation erforderlich ist
+- Einlösungen von E-Coupons: bis 30 Tage nach Ablauf des jeweiligen Coupons, danach automatische Löschung
 
 Gesetzliche Aufbewahrungspflichten bleiben unberührt.
 
@@ -102,7 +114,7 @@ Sie haben außerdem das Recht, sich bei der Datenschutzbehörde zu beschweren (�
 
 ## 13. Löschung des Benutzerkontos
 
-Sie können Ihr Konto jederzeit in der App löschen: Profil → „Konto löschen“. Dabei werden Ihr Konto, Ihr Profil (Benutzername und Avatar) und Ihre Favoriten gelöscht. Von Ihnen erstellte Events werden sofort ausgeblendet und spätestens innerhalb von 30 Tagen endgültig gelöscht, einschließlich Bild und der Bewertungen dazu. Bewertungen, die Sie zu Events anderer abgegeben haben, bleiben ohne Bezug zu Ihrem Konto erhalten und werden danach nur noch als „Nutzer“ ohne Benutzernamen und Avatar angezeigt. Meldungen zu Inhalten bleiben zur Dokumentation der Moderation gespeichert. Gesetzliche Aufbewahrungspflichten bleiben unberührt.
+Sie können Ihr Konto jederzeit in der App löschen: Profil → „Konto löschen“. Dabei werden Ihr Konto, Ihr Profil (Benutzername und Avatar) und Ihre Favoriten gelöscht. Von Ihnen erstellte Events werden sofort ausgeblendet und spätestens innerhalb von 30 Tagen endgültig gelöscht, einschließlich Bild und der Bewertungen dazu. Bewertungen, die Sie zu Events anderer abgegeben haben, bleiben ohne Bezug zu Ihrem Konto erhalten und werden danach nur noch als „Nutzer“ ohne Benutzernamen und Avatar angezeigt. Meldungen zu Inhalten bleiben zur Dokumentation der Moderation gespeichert. Einlösungen von E-Coupons bleiben ohne Bezug zu Ihrem Konto bis 30 Tage nach Ablauf des jeweiligen Coupons gespeichert, damit ein Coupon nicht mehrfach eingelöst werden kann, und werden danach gelöscht. Gesetzliche Aufbewahrungspflichten bleiben unberührt.
 
 Alternativ können Sie die Löschung per E-Mail an alpinsprung@icloud.com beantragen.
 
@@ -114,4 +126,4 @@ Wir können diese Datenschutzerklärung bei rechtlichen Änderungen oder neuen F
 
 Bei Fragen zum Datenschutz: alpinsprung@icloud.com
 
-Stand: November 2026
+Stand: Dezember 2026
